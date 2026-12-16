@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PocketWallet — Offline-First Android Personal Finance &amp; Expense Tracker</title>
+  <meta
+    name="description"
+    content="Track expenses, manage Cash, Bank, bKash, Nagad &amp; Rocket accounts, set smart budgets, and reach savings goals—100% offline on Android with PocketWallet."
+  />
+  <meta name="theme-color" content="#F4F9E9" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PocketWallet — Private Android Expense &amp; Budget Tracker" />
+  <meta
+    property="og:description"
+    content="An offline-first personal finance app for Android. Local SQLite storage, PIN &amp; biometric lock, interactive charts, budgets, and CSV/PDF export."
+  />
+  <meta property="og:image" content="assets/images/og-preview.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PocketWallet for Android" />
+  <meta
+    name="twitter:description"
+    content="Offline-first personal expense, budget, and savings tracker built for everyday clarity."
+  />
+  <meta name="twitter:image" content="assets/images/og-preview.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/app-icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/images/app-icon.png" />
+
+  <!-- Font Loading Strategy -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Section 1: Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="PocketWallet home">
+        <img
+          src="assets/images/app-icon-192.png"
+          alt="PocketWallet application icon"
+          class="brand-icon"
+          width="40"
+          height="40"
+        />
+        <span class="brand-name">PocketWallet</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#download" class="nav-link">Android APK</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="btn btn-primary btn-sm"
+          data-download-apk
+          aria-label="Download PocketWallet APK for Android"
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12" />
+            <path d="m7 11 5 5 5-5" />
+            <path d="M5 21h14" />
+          </svg>
+          <span>Download</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuToggle"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+          aria-label="Toggle navigation menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileNavDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#features" class="mobile-nav-link">Features</a>
+        <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
+        <a href="#download" class="mobile-nav-link">Android APK</a>
+        <button type="button" class="btn btn-primary btn-block" data-download-apk>
+          Download for Android
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 2: Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-blob hero-bg-blob--left" aria-hidden="true"></div>
+      <div class="hero-bg-blob hero-bg-blob--right" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-app-pill">
+            <img
+              src="assets/images/app-icon-192.png"
+              alt=""
+              class="hero-pill-icon"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            />
+            <span>Android App</span>
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span data-app-version>v1.0.0</span>
+            <span class="pill-tag">100% Offline</span>
+          </div>
+
+          <h1 class="hero-title">
+            Keep every taka, budget, and goal <span class="highlight-lime">in your pocket.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            PocketWallet is a private, offline-first personal finance tracker for Android.
+            Manage cash, bank, and mobile wallets like bKash, Nagad, and Rocket—with clear charts,
+            smart budget alerts, and zero cloud tracking.
+          </p>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary btn-lg" data-download-apk>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12V7a7 7 0 0 1 14 0v5" />
+                <rect x="4" y="12" width="16" height="8" rx="3" />
+                <path d="M9 16h6" />
+              </svg>
+              <span>Download for Android</span>
+            </button>
+
+            <a href="#features" class="btn btn-secondary btn-lg">
+              <span>Explore Features</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m13 6 6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+
+          <ul class="hero-trust-list" aria-label="Key highlights">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              <span>Local SQLite storage</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              <span>PIN &amp; fingerprint lock</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              <span>CSV &amp; PDF reports</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hero Cartoon + UI Vector Illustration (Derived faithfully from HomeScreen & LightPalette) -->
+        <div class="hero-visual" aria-label="Illustrated preview of the PocketWallet Android dashboard">
+          <div class="hero-scene">
+            <!-- Floating Cartoon Coin (Top Left) -->
+            <svg class="float-badge float-badge--coin" viewBox="0 0 84 84" fill="none" aria-hidden="true">
+              <circle cx="42" cy="44" r="32" fill="#DCE3D3" />
+              <circle cx="42" cy="40" r="32" fill="#B7E66B" stroke="#263D24" stroke-width="3.5" />
+              <circle cx="42" cy="40" r="22" fill="#ECFCCB" stroke="#4D7C0F" stroke-width="2.5" stroke-dasharray="5 4" />
+              <path d="M42 28v24M36 33c0-3 3-4.5 6-4.5s6 1.5 6 4.5-3 4.5-6 5.5-6 2.5-6 5.5 3 4.5 6 4.5 6-1.5 6-4.5" stroke="#263D24" stroke-width="3" stroke-linecap="round" />
+            </svg>
+
+            <!-- Floating Cartoon Shield Badge (Bottom Left) -->
+            <div class="float-chip float-chip--shield" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none">
+                <path d="M18 4 6 9v8.5c0 7.4 5.1 13.7 12 15.5 6.9-1.8 12-8.1 12-15.5V9L18 4Z" fill="#ECFCCB" stroke="#263D24" stroke-width="2.4" stroke-linejoin="round" />
+                <path d="m13 18 3.5 3.5L23.5 14" stroke="#4D7C0F" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <div>
+                <strong>Offline Vault</strong>
+                <span>PIN + Biometric</span>
+              </div>
+            </div>
+
+            <!-- Floating Cartoon Wallet Mascot Accent (Top Right) -->
+            <div class="float-chip float-chip--wallet" aria-hidden="true">
+              <svg viewBox="0 0 42 42" fill="none">
+                <rect x="4" y="10" width="34" height="24" rx="7" fill="#65A30D" stroke="#263D24" stroke-width="2.5" />
+                <path d="M7 10V8a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v2" fill="#4D7C0F" stroke="#263D24" stroke-width="2.5" />
+                <rect x="24" y="18" width="15" height="9" rx="4.5" fill="#F4F9E9" stroke="#263D24" stroke-width="2.4" />
+                <circle cx="29" cy="22.5" r="2" fill="#263D24" />
+              </svg>
+              <div>
+                <strong>bKash · Cash · Bank</strong>
+                <span>Instant transfers</span>
+              </div>
+            </div>
+
+            <!-- Vector Illustrated Phone Mockup reflecting actual src/app/(tabs)/index.tsx layout -->
+            <div class="phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <!-- App Header -->
+                <div class="app-mock-header">
+                  <div class="app-mock-user">
+                    <span class="app-mock-avatar">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="#4D7C0F" stroke-width="2.2" aria-hidden="true">
+                        <circle cx="12" cy="8" r="4" />
+                        <path d="M5 20a7 7 0 0 1 14 0" />
+                      </svg>
+                    </span>
+                    <div>
+                      <span class="app-mock-kicker">PocketWallet</span>
+                      <span class="app-mock-title">This Month</span>
+                    </div>
+                  </div>
+                  <span class="app-mock-badge">Offline</span>
+                </div>
+
+                <!-- Period Chips -->
+                <div class="app-mock-chips" aria-hidden="true">
+                  <span>Today</span>
+                  <span>This Week</span>
+                  <span class="active">This Month</span>
+                </div>
+
+                <!-- Total Balance Hero Card (matches palette.primaryDark #4D7C0F) -->
+                <div class="app-balance-card">
+                  <div class="app-balance-top">
+                    <span>Total Balance</span>
+                    <span class="app-accounts-pill">Accounts →</span>
+                  </div>
+                  <div class="app-balance-amount">৳ 48,250</div>
+                  <div class="app-balance-meta">
+                    <div>
+                      <small>Today Spent</small>
+                      <span>৳ 420</span>
+                    </div>
+                    <div>
+                      <small>This Month</small>
+                      <span>৳ 14,680</span>
+                    </div>
+                    <div>
+                      <small>Rem. Budget</small>
+                      <span>৳ 10,320</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Income vs Expense Pair -->
+                <div class="app-kpi-row">
+                  <div class="app-kpi-card">
+                    <span class="kpi-dot kpi-dot--income">↘</span>
+                    <div>
+                      <small>Income</small>
+                      <strong class="text-income">৳ 62,930</strong>
+                    </div>
+                  </div>
+                  <div class="app-kpi-card">
+                    <span class="kpi-dot kpi-dot--expense">↗</span>
+                    <div>
+                      <small>Expenses</small>
+                      <strong class="text-expense">৳ 14,680</strong>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Category Breakdown Preview Card -->
+                <div class="app-chart-card">
+                  <div class="app-chart-head">
+                    <strong>Expense by Category</strong>
+                    <span>Reports</span>
+                  </div>
+                  <div class="app-chart-body">
+                    <svg class="mini-donut" viewBox="0 0 72 72" aria-hidden="true">
+                      <circle cx="36" cy="36" r="24" fill="none" stroke="#EDF1E7" stroke-width="11" />
+                      <circle cx="36" cy="36" r="24" fill="none" stroke="#65A30D" stroke-width="11" stroke-dasharray="68 151" stroke-dashoffset="0" stroke-linecap="round" />
+                      <circle cx="36" cy="36" r="24" fill="none" stroke="#F97316" stroke-width="11" stroke-dasharray="42 151" stroke-dashoffset="-74" stroke-linecap="round" />
+                      <circle cx="36" cy="36" r="24" fill="none" stroke="#3B82F6" stroke-width="11" stroke-dasharray="26 151" stroke-dashoffset="-122" stroke-linecap="round" />
+                    </svg>
+                    <ul class="mini-legend">
+                      <li><i class="dot dot--lime"></i><span>Bills &amp; Housing</span><b>45%</b></li>
+                      <li><i class="dot dot--orange"></i><span>Food &amp; Dining</span><b>28%</b></li>
+                      <li><i class="dot dot--blue"></i><span>Transport</span><b>17%</b></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Key Features -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Built for Everyday Clarity</span>
+          <h2 class="section-title">Everything you need to master your money</h2>
+          <p class="section-subtitle">
+            Designed to keep daily tracking effortless while giving you complete control over your
+            accounts, budgets, and savings—without needing an internet connection.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <article class="feature-card reveal">
+            <div class="feature-illustration" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <rect x="10" y="14" width="44" height="36" rx="12" fill="#ECFCCB" stroke="#263D24" stroke-width="2.5" />
+                <path d="M22 30c0-5.5 4.5-10 10-10s10 4.5 10 10v4H22v-4Z" fill="#B7E66B" stroke="#263D24" stroke-width="2.4" />
+                <rect x="20" y="32" width="24" height="14" rx="5" fill="#FFFFFF" stroke="#263D24" stroke-width="2.4" />
+                <circle cx="32" cy="39" r="2.5" fill="#4D7C0F" />
+              </svg>
+            </div>
+            <h3>100% Offline SQLite Privacy</h3>
+            <p>
+              Your transactions live exclusively on your Android device in a local SQLite database.
+              No sign-ups, no cloud sync fees, and no third-party tracking.
+            </p>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="feature-card reveal">
+            <div class="feature-illustration" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <rect x="8" y="18" width="34" height="24" rx="7" fill="#65A30D" stroke="#263D24" stroke-width="2.5" />
+                <rect x="22" y="24" width="34" height="24" rx="7" fill="#ECFCCB" stroke="#263D24" stroke-width="2.5" />
+                <path d="M31 36h16M43 32l4 4-4 4" stroke="#263D24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Cash, Bank &amp; Mobile Wallets</h3>
+            <p>
+              Organize Cash, Bank accounts, bKash, Nagad, Rocket, and custom accounts in one view.
+              Move money between accounts without inflating your spending totals.
+            </p>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="feature-card reveal">
+            <div class="feature-illustration" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="22" fill="#ECFCCB" stroke="#263D24" stroke-width="2.5" />
+                <path d="M18 39c4-7 10-12 14-12s7 4 14-6" stroke="#4D7C0F" stroke-width="3" stroke-linecap="round" />
+                <rect x="17" y="42" width="30" height="7" rx="3.5" fill="#FFFFFF" stroke="#263D24" stroke-width="2.2" />
+                <rect x="17" y="42" width="21" height="7" rx="3.5" fill="#B7E66B" stroke="#263D24" stroke-width="2.2" />
+              </svg>
+            </div>
+            <h3>Smart Budgets &amp; Alerts</h3>
+            <p>
+              Set weekly, monthly, or yearly limits—overall or per category—with optional balance
+              carry-forward and gentle alerts at 50%, 75%, 90%, and 100%.
+            </p>
+          </article>
+
+          <!-- Feature 4 -->
+          <article class="feature-card reveal">
+            <div class="feature-illustration" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <rect x="10" y="12" width="44" height="40" rx="11" fill="#FFFFFF" stroke="#263D24" stroke-width="2.5" />
+                <rect x="18" y="31" width="7" height="13" rx="3" fill="#B7E66B" stroke="#263D24" stroke-width="2.2" />
+                <rect x="28.5" y="23" width="7" height="21" rx="3" fill="#65A30D" stroke="#263D24" stroke-width="2.2" />
+                <rect x="39" y="27" width="7" height="17" rx="3" fill="#E8F3D5" stroke="#263D24" stroke-width="2.2" />
+              </svg>
+            </div>
+            <h3>Visual Reports &amp; Predictions</h3>
+            <p>
+              See where your money goes with interactive category pie charts, 6-month income vs.
+              expense bars, weekly calculations, and data-backed spending forecasts.
+            </p>
+          </article>
+
+          <!-- Feature 5 -->
+          <article class="feature-card reveal">
+            <div class="feature-illustration" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <ellipse cx="32" cy="36" rx="19" ry="15" fill="#B7E66B" stroke="#263D24" stroke-width="2.5" />
+                <path d="M26 24h12" stroke="#263D24" stroke-width="2.8" stroke-linecap="round" />
+                <circle cx="32" cy="15" r="5.5" fill="#ECFCCB" stroke="#263D24" stroke-width="2.2" />
+                <circle cx="24" cy="34" r="2" fill="#263D24" />
+                <path d="M35 37c1.5 1.5 4 1.5 5.5 0" stroke="#263D24" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Savings Goals &amp; Calendar</h3>
+            <p>
+              Build an emergency fund or save for upcoming milestones with contribution tracking,
+              and browse daily income and spending on a monthly or weekly financial calendar.
+            </p>
+          </article>
+
+          <!-- Feature 6 -->
+          <article class="feature-card reveal">
+            <div class="feature-illustration" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M16 12h22l10 10v30a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z" fill="#ECFCCB" stroke="#263D24" stroke-width="2.5" stroke-linejoin="round" />
+                <path d="M38 12v10h10" fill="#B7E66B" stroke="#263D24" stroke-width="2.5" stroke-linejoin="round" />
+                <path d="M22 33h20M22 41h14" stroke="#263D24" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="45" cy="44" r="9" fill="#65A30D" stroke="#263D24" stroke-width="2.4" />
+                <path d="m41.5 44 2.3 2.3 4.7-4.7" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Verified Backups &amp; Exports</h3>
+            <p>
+              Lock the app with a salted SHA-256 PIN or biometrics, attach receipt photos, back up
+              with checksum-verified JSON files, and export clean CSV or PDF reports.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: How It Works & Why Choose PocketWallet -->
+    <section class="section workflow-section" id="how-it-works">
+      <div class="container">
+        <div class="workflow-wrapper">
+          <div class="section-header section-header--left">
+            <span class="section-eyebrow">Start in Under a Minute</span>
+            <h2 class="section-title">Simple onboarding, powerful daily control</h2>
+            <p class="section-subtitle">
+              No account registration required. Open PocketWallet, set your preferred currency and
+              wallets, and start logging in seconds.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card reveal">
+              <div class="step-badge">1</div>
+              <div class="step-illustration" aria-hidden="true">
+                <svg viewBox="0 0 56 56" fill="none">
+                  <rect x="8" y="10" width="40" height="36" rx="10" fill="#FFFFFF" stroke="#263D24" stroke-width="2.4" />
+                  <circle cx="21" cy="24" r="6" fill="#B7E66B" stroke="#263D24" stroke-width="2.2" />
+                  <path d="M31 22h11M31 28h8M15 37h26" stroke="#263D24" stroke-width="2.4" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Pick Currency &amp; Wallets</h3>
+              <p>
+                Choose from 12+ currencies (BDT, USD, EUR, GBP, INR &amp; more) and enable presets
+                like Cash Wallet, bKash, Nagad, Rocket, or Bank.
+              </p>
+            </div>
+
+            <div class="step-card reveal">
+              <div class="step-badge">2</div>
+              <div class="step-illustration" aria-hidden="true">
+                <svg viewBox="0 0 56 56" fill="none">
+                  <rect x="11" y="8" width="34" height="40" rx="8" fill="#ECFCCB" stroke="#263D24" stroke-width="2.4" />
+                  <path d="M19 20h18M19 28h12M19 36h15" stroke="#4D7C0F" stroke-width="2.5" stroke-linecap="round" />
+                  <circle cx="40" cy="39" r="9" fill="#B7E66B" stroke="#263D24" stroke-width="2.4" />
+                  <path d="M40 35v8M36 39h8" stroke="#263D24" stroke-width="2.4" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Log Expenses &amp; Receipts</h3>
+              <p>
+                Record expenses, income, or account transfers with 17 built-in categories, custom
+                icons, search filters, and optional receipt photos.
+              </p>
+            </div>
+
+            <div class="step-card reveal">
+              <div class="step-badge">3</div>
+              <div class="step-illustration" aria-hidden="true">
+                <svg viewBox="0 0 56 56" fill="none">
+                  <circle cx="28" cy="28" r="19" fill="#FFFFFF" stroke="#263D24" stroke-width="2.4" />
+                  <path d="M28 9a19 19 0 0 1 19 19H28V9Z" fill="#B7E66B" stroke="#263D24" stroke-width="2.4" stroke-linejoin="round" />
+                  <path d="M18 38c3.5 3.5 9.5 4.5 14 2" stroke="#4D7C0F" stroke-width="2.6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Stay Ahead of Budgets</h3>
+              <p>
+                Monitor remaining budgets on your dashboard, get timely threshold reminders, and
+                export full reports whenever you need them.
+              </p>
+            </div>
+          </div>
+
+          <!-- Verified Technical Highlights Strip -->
+          <div class="highlights-strip" aria-label="Additional PocketWallet benefits">
+            <div class="highlight-item">
+              <strong>Exact Minor-Unit Math</strong>
+              <span>Integer arithmetic avoids floating-point rounding surprises.</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Light &amp; Dark Lime Modes</strong>
+              <span>Matches your phone theme with crisp light and dark palettes.</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Custom Reminders</strong>
+              <span>Daily check-ins, upcoming bills, and recurring payment alerts.</span>
+            </div>
+            <div class="highlight-item">
+              <strong>12+ Built-in Currencies</strong>
+              <span>Switch display formatting anytime without altering history.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Final Download Call to Action -->
+    <section class="section cta-section" id="download">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-illustration" aria-hidden="true">
+            <!-- Minimal Cartoon Android & PocketWallet Card Illustration -->
+            <svg viewBox="0 0 220 190" fill="none">
+              <circle cx="110" cy="96" r="78" fill="#E8F3D5" />
+              <!-- Friendly Android Head Silhouette -->
+              <path d="M72 68c0-20 17-34 38-34s38 14 38 34v8H72v-8Z" fill="#B7E66B" stroke="#263D24" stroke-width="3" />
+              <line x1="87" y1="39" x2="78" y2="25" stroke="#263D24" stroke-width="3" stroke-linecap="round" />
+              <line x1="133" y1="39" x2="142" y2="25" stroke="#263D24" stroke-width="3" stroke-linecap="round" />
+              <circle cx="94" cy="56" r="3.5" fill="#263D24" />
+              <circle cx="126" cy="56" r="3.5" fill="#263D24" />
+              <!-- Wallet Front Body -->
+              <rect x="52" y="74" width="116" height="76" rx="20" fill="#65A30D" stroke="#263D24" stroke-width="3.2" />
+              <path d="M64 88h92" stroke="#B7E66B" stroke-width="3" stroke-linecap="round" />
+              <rect x="122" y="99" width="54" height="28" rx="14" fill="#F4F9E9" stroke="#263D24" stroke-width="3" />
+              <circle cx="137" cy="113" r="5" fill="#4D7C0F" />
+              <!-- Sparkles -->
+              <path d="M36 62l3-8 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#B7E66B" stroke="#263D24" stroke-width="1.8" />
+              <circle cx="182" cy="58" r="6" fill="#FFFFFF" stroke="#263D24" stroke-width="2.2" />
+            </svg>
+          </div>
+
+          <div class="cta-content">
+            <span class="section-eyebrow">Ready for Android</span>
+            <h2 class="cta-title">Take control of your personal finances today</h2>
+            <p class="cta-subtitle">
+              Download the latest PocketWallet Android APK directly and start tracking offline in
+              seconds—no subscriptions, no accounts, just clarity.
+            </p>
+
+            <div class="cta-meta-badges" id="appMetaBadges">
+              <span class="meta-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" />
+                </svg>
+                <span>Version <strong data-app-version>1.0.0</strong></span>
+              </span>
+              <span class="meta-badge" data-apk-size-wrap hidden>
+                <span>Size <strong data-apk-size></strong></span>
+              </span>
+              <span class="meta-badge" data-min-android-wrap hidden>
+                <span>Requires <strong data-min-android></strong></span>
+              </span>
+              <span class="meta-badge">
+                <span>Format <strong>Android APK</strong></span>
+              </span>
+            </div>
+
+            <div class="cta-actions">
+              <button type="button" class="btn btn-primary btn-xl" data-download-apk>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12" />
+                  <path d="m7 11 5 5 5-5" />
+                  <path d="M5 21h14" />
+                </svg>
+                <span>Download Now</span>
+              </button>
+
+              <a
+                href="https://github.com/ferdoushasanpr/pocketwallet"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-xl"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>View Source on GitHub</span>
+              </a>
+            </div>
+
+            <p class="install-hint">
+              Tip: When installing an APK outside Google Play, Android may ask you to allow
+              installation from your browser.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 6: Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="assets/images/app-icon-192.png"
+          alt="PocketWallet icon"
+          class="footer-icon"
+          width="32"
+          height="32"
+          loading="lazy"
+        />
+        <div>
+          <strong>PocketWallet</strong>
+          <span>Offline-first Android personal finance</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a
+          href="https://github.com/ferdoushasanpr/pocketwallet"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub Repository
+        </a>
+        <a
+          href="https://github.com/ferdoushasanpr/pocketwallet/blob/features/LICENSE"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          MIT License
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> PocketWallet. Open-source Android application.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Download Status / Fallback Toast -->
+  <div
+    class="download-toast"
+    id="downloadToast"
+    role="status"
+    aria-live="polite"
+    hidden
+  >
+    <div class="download-toast-content">
+      <span class="download-toast-text" id="downloadToastMessage"></span>
+      <a
+        id="downloadToastLink"
+        class="download-toast-link"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        hidden
+      >
+        Open link
+      </a>
+    </div>
+    <button
+      type="button"
+      class="download-toast-close"
+      id="downloadToastClose"
+      aria-label="Dismiss notification"
+    >
+      &times;
+    </button>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
